@@ -5,7 +5,7 @@ description = "Finding walking distances and times between train stations"
 authors = [{ name = "TransitMatters Labs Team" }]
 requires-python = ">=3.14,<3.15"
 dependencies = [
-    "requests~=2.32.3",
+    "requests>=2.32.3,<2.34.0",
 ]
 
 [dependency-groups]
